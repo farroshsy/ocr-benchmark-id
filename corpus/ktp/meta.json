@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "seed": 20260728,
+  "count": 300,
+  "document_type": "KTP",
+  "synthetic": true,
+  "note": "Every card is fabricated. No real identity data is present. Rendering is a separate step; this file is the ground truth."
+}
