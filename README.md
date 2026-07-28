@@ -74,3 +74,20 @@ show the metric behaving as intended.
 - `SCORING.md` — the rules, v1.0, published before results
 - `corpus/README.md` — why the corpus is synthetic and what that costs
 - `SPEC.md` — scope and definition of done
+
+## Leaderboard
+
+Static page, generated from committed JSON only:
+
+```bash
+python -m bench.score.build_site   # -> site/index.html
+```
+
+No template rows and no placeholder entries. If nothing has been scored the page
+says so — a leaderboard showing invented entries would undermine the only thing
+this benchmark is for.
+
+Ranked by **precision, then coverage**. Never by accuracy: see the table on the
+page for why the worse system wins that ranking.
+
+Deploys on Vercel as-is (`vercel.json` runs the generator at build time).
